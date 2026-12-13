@@ -1,0 +1,14 @@
+# Minimal shared configuration: gives pre-commit.ci a valid config without
+# reformatting existing files. Hooks here are non-mutating and cheap.
+minimum_pre_commit_version: 3.0.0
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-case-conflict
+      - id: check-merge-conflict
+      - id: check-yaml
+      - id: check-json
+
+ci:
+  autoupdate_schedule: weekly
